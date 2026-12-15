@@ -1,0 +1,11 @@
+accelerate
+datasets
+evaluate
+fsspec
+huggingface-hub
+matplotlib
+numpy
+pandas
+sentencepiece
+torch
+transformers
