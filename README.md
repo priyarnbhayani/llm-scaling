@@ -1,8 +1,8 @@
 # LLM scaling laws
 
-I compared how well several language models predicted the next token and how long they took to respond. In [this lab](notebooks/Scaling_laws_lab.ipynb), GPT-2 Medium had lower perplexity than the smaller models and ran faster than GPT-2 Large. The timing depends on the hardware.
+I compared DistilGPT2 with several sizes of GPT-2 to see how much I could learn about the larger models from the smaller ones. I measured how well each model predicted the next token and how long it took to respond.
 
-The comparison uses several sizes of GPT-2 and DistilGPT2. I was interested in how far I could extrapolate from the smaller models.
+In [my tests](notebooks/Scaling_laws_lab.ipynb), GPT-2 Medium had lower perplexity than the smaller models and ran faster than GPT-2 Large. Timings depend on the hardware.
 
 ## Running the notebook
 
